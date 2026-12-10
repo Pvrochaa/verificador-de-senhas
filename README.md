@@ -18,6 +18,10 @@ Ferramenta em Python que analisa a força de uma senha, checa se ela já vazou e
 
 ![Gerar](imagens/gerar.png)
 
+**15 testes automatizados passando**
+
+![Testes](imagens/testes.png)
+
 ## O que faz
 - Dá uma nota de 0 a 100 considerando tamanho, variedade de caracteres, repetições e sequências óbvias.
 - Reconhece senhas muito comuns (como `123456`).
